@@ -1,0 +1,580 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #1f272b;
+    background-image: url("meetings-bg.jpg");
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =================================
+   HEADER NAVIGATION
+================================= */
+
+.header-area {
+    background-color: #212529;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.header-area .navbar {
+    padding: 0;
+}
+
+.header-area .navbar-nav .nav-item {
+    margin-left: 22px;
+}
+
+.header-area .navbar-nav .nav-link {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    transition: color 0.3s ease;
+}
+
+.header-area .navbar-nav .nav-link.active,
+.header-area .navbar-nav .nav-link:hover {
+    color: #f5a425;
+}
+
+/* Mobile Navbar Toggler */
+
+.header-area .navbar-toggler {
+    border-color: #ffffff;
+}
+
+.header-area .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.header-area .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Section Scroll Spacing */
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* =================================
+   HEADING PAGE
+================================= */
+
+.heading-page {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px 20px;
+    overflow: hidden;
+}
+
+.heading-page::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("education.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: grayscale(35%);
+    z-index: 1;
+}
+
+.heading-page .container {
+    position: relative;
+    z-index: 2;
+}
+
+.heading-page h6 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.heading-page h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+/* =================================
+   MEETINGS PAGE
+================================= */
+
+.meetings-page {
+    padding: 60px 20px;
+}
+
+.meeting-single-item {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.meeting-single-item .thumb {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.meeting-single-item .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.meeting-single-item .thumb .price {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    z-index: 2;
+}
+
+.meeting-single-item .thumb .price span {
+    background-color: rgba(250, 250, 250, 0.92);
+    color: #1f272b;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 7px 16px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.meeting-single-item .thumb .date {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background-color: rgba(250, 250, 250, 0.92);
+    width: 68px;
+    height: 76px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.meeting-single-item .thumb .date h6 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #a12c2f;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.meeting-single-item .thumb .date h6 span {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f272b;
+    margin-top: 3px;
+}
+
+.meeting-single-item .down-content {
+    background-color: #ffffff;
+    padding: 45px 45px 40px 45px;
+}
+
+.meeting-single-item .down-content h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #1f272b;
+    margin-bottom: 10px;
+}
+
+.meeting-single-item .down-content .subtitle {
+    font-size: 14px;
+    color: #2a2a2a;
+}
+
+/* =================================
+   COURSES SECTION
+================================= */
+
+/* Outer White Container */
+
+.outer-white-card {
+    width: 100%;
+    max-width: 1140px;
+    margin: 90px auto;
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Inner Light-Grey Container */
+
+.inner-grey-box {
+    background-color: #eeeeee;
+    padding: 60px 45px 95px 45px;
+    width: 100%;
+}
+
+/* Header Typography */
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header .subtitle {
+    font-size: 13px;
+    font-weight: 400;
+    color: #555555;
+    margin-bottom: 6px;
+}
+
+.section-header h2 {
+    font-family: 'Lora', serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: #1f272b;
+    letter-spacing: 0.3px;
+}
+
+.section-header h2 span {
+    color: #a12c2f;
+}
+
+/* 3-Column Card Grid */
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* Individual White Course Card */
+
+.course-card {
+    background-color: #ffffff;
+    padding: 16px 16px 34px 16px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img {
+    width: 100%;
+    height: 175px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 0 16px;
+    min-width: 0;
+}
+
+.card-body .category {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: #a12c2f;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.card-body h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2a2a2a;
+    line-height: 1.4;
+    margin-bottom: 14px;
+    overflow-wrap: break-word;
+}
+
+.card-body .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 12px;
+    color: #555555;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d8d8d8;
+    margin-bottom: 24px;
+}
+
+/* Crimson Pill Button */
+
+.enroll-btn {
+    display: inline-block;
+    background-color: #a12c2f;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 11px 30px;
+    border-radius: 25px;
+    transition: opacity 0.3s ease;
+    max-width: 100%;
+    text-align: center;
+}
+
+.enroll-btn:hover {
+    opacity: 0.9;
+    color: #ffffff;
+}
+
+/* =================================
+   BACK TO MEETINGS BUTTON
+================================= */
+
+.main-button-red {
+    text-align: center;
+    margin: 40px auto 60px;
+    padding: 0 15px;
+}
+
+.main-button-red a {
+    display: inline-block;
+    width: 200px;
+    max-width: 100%;
+    background-color: #a12c2f;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 25px;
+    letter-spacing: 0.5px;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 991.98px) {
+
+    .header-area .navbar-collapse {
+        background-color: #212529;
+        padding: 15px 0;
+    }
+
+    .header-area .navbar-nav .nav-item {
+        margin-left: 0;
+    }
+
+    .outer-white-card {
+        margin: 60px auto;
+    }
+
+    .inner-grey-box {
+        padding: 50px 30px 70px;
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .card-body {
+        padding: 0 10px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 640px) {
+
+    .heading-page {
+        min-height: 300px;
+        padding: 100px 15px 30px;
+    }
+
+    .heading-page h2 {
+        font-size: 24px;
+    }
+
+    .outer-white-card {
+        margin: 40px auto;
+        padding: 16px;
+    }
+
+    .inner-grey-box {
+        padding: 40px 20px 60px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .course-card {
+        padding: 16px 16px 28px;
+    }
+
+    .card-img {
+        height: 200px;
+    }
+
+    .card-body {
+        padding: 0 10px;
+    }
+
+    .main-button-red a {
+        width: 200px;
+    }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 400px) {
+
+    .heading-page h6 {
+        font-size: 11px;
+    }
+
+    .heading-page h2 {
+        font-size: 21px;
+    }
+
+    .outer-white-card {
+        padding: 10px;
+    }
+
+    .inner-grey-box {
+        padding: 30px 12px 45px;
+    }
+
+    .section-header h2 {
+        font-size: 25px;
+    }
+
+    .card-img {
+        height: 170px;
+    }
+
+    .card-body h3 {
+        font-size: 16px;
+    }
+
+    .card-body .meta {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .enroll-btn {
+        padding: 10px 22px;
+    }
+}
+
+/* =================================
+   VERY SMALL SCREENS
+================================= */
+
+@media (max-width: 240px) {
+
+    .heading-page h2 {
+        font-size: 17px;
+    }
+
+    .outer-white-card {
+        padding: 6px;
+    }
+
+    .inner-grey-box {
+        padding: 25px 8px 35px;
+    }
+
+    .section-header h2 {
+        font-size: 21px;
+    }
+
+    .card-img {
+        height: 130px;
+    }
+
+    .course-card {
+        padding: 10px 8px 20px;
+    }
+
+    .card-body {
+        padding: 0 5px;
+    }
+
+    .card-body .category {
+        font-size: 9px;
+    }
+
+    .card-body h3 {
+        font-size: 14px;
+    }
+
+    .card-body .meta {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .enroll-btn {
+        font-size: 10px;
+        padding: 9px 15px;
+    }
+
+    .main-button-red a {
+        font-size: 10px;
+        width: 100%;
+        padding: 10px 5px;
+    }
+}

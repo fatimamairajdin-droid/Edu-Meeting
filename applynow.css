@@ -1,0 +1,574 @@
+
+
+/* =================================
+   COMMON STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #1f272b;
+    background-image: url("meetings-bg.jpg");
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =================================
+   HEADER NAVIGATION
+================================= */
+
+.header-area {
+    background-color: #212529;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.header-area .logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.header-area .navbar-nav .nav-item {
+    margin-left: 22px;
+}
+
+.header-area .navbar-nav .nav-link {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    transition: color 0.3s ease;
+}
+
+.header-area .navbar-nav .nav-link.active,
+.header-area .navbar-nav .nav-link:hover {
+    color: #f5a425;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* =================================
+   HEADING PAGE
+================================= */
+
+.heading-page {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px 40px;
+
+    background-image: url('apply-bg.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: grayscale(35%);
+}
+
+.heading-page h6 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.heading-page h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+/* =================================
+   MEETINGS PAGE
+================================= */
+
+.meetings-page {
+    padding: 95px 20px;
+}
+
+/* Main Combined Card */
+
+.meeting-single-item {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    min-width: 0;
+}
+
+/* Top Image Section */
+
+.meeting-single-item .thumb {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.meeting-single-item .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Top-Left Price Pill */
+
+.meeting-single-item .thumb .price {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    z-index: 2;
+}
+
+.meeting-single-item .thumb .price span {
+    background-color: rgba(250, 250, 250, 0.92);
+    color: #1f272b;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 7px 16px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Top-Right Date Box */
+
+.meeting-single-item .thumb .date {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    background-color: rgba(250, 250, 250, 0.92);
+    width: 68px;
+    height: 76px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.meeting-single-item .thumb .date h6 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #a12c2f;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.meeting-single-item .thumb .date h6 span {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f272b;
+    margin-top: 3px;
+}
+
+/* Bottom White Content Box */
+
+.meeting-single-item .down-content {
+    background-color: #ffffff;
+    padding: 45px;
+    min-width: 0;
+}
+
+.meeting-single-item .down-content h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #1f272b;
+    margin-bottom: 10px;
+    overflow-wrap: break-word;
+}
+
+.meeting-single-item .down-content .subtitle {
+    font-size: 14px;
+    color: #2a2a2a;
+    overflow-wrap: break-word;
+}
+
+/* Horizontal Dividers */
+
+.divider {
+    border: 0;
+    border-top: 1px solid #eeeeee;
+    margin: 35px 0;
+}
+
+/* Description Text & Blue Links */
+
+.meeting-single-item .down-content .description {
+    font-size: 14px;
+    line-height: 25px;
+    color: #2a2a2a;
+    overflow-wrap: break-word;
+}
+
+.meeting-single-item .down-content .description a {
+    color: #3cf;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.meeting-single-item .down-content .description a:hover {
+    color: #f5a425;
+}
+
+/* 3-Column Grid (Hours, Location, Book Now) */
+
+.info-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.info-col {
+    min-width: 0;
+}
+
+.info-col h5 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f272b;
+    margin-bottom: 14px;
+}
+
+.info-col p {
+    font-size: 14px;
+    line-height: 24px;
+    color: #2a2a2a;
+    overflow-wrap: break-word;
+}
+
+/* Share Section */
+
+.share {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.share h5 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f272b;
+    margin-bottom: 0;
+}
+
+.share ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 0;
+    padding-left: 0;
+}
+
+.share ul li,
+.share ul li a {
+    font-size: 14px;
+    color: #2a2a2a;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.share ul li a:hover {
+    color: #f5a425;
+}
+
+/* =================================
+   BACK TO MEETINGS BUTTON
+================================= */
+
+.main-button-red {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    padding: 0 15px;
+}
+
+.main-button-red a {
+    display: inline-block;
+    width: 260px;
+    max-width: 100%;
+    background-color: #a12c2f;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 25px;
+    letter-spacing: 0.5px;
+    transition: opacity 0.3s ease;
+    overflow-wrap: break-word;
+}
+
+.main-button-red a:hover {
+    opacity: 0.9;
+}
+
+/* =================================
+   FOOTER SECTION
+================================= */
+
+.footer {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 50px 0;
+}
+
+.footer p {
+    text-transform: uppercase;
+    font-size: 13px;
+    color: #ffffff;
+    line-height: 1.85;
+    margin-bottom: 0;
+    letter-spacing: 0.3px;
+    overflow-wrap: break-word;
+}
+
+.footer p a {
+    color: #f5a425;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer p a:hover {
+    color: #dc911c;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 991.98px) {
+
+    .header-area .navbar-nav .nav-item {
+        margin-left: 0;
+    }
+
+    .header-area .navbar-nav {
+        padding-top: 10px;
+    }
+
+    .heading-page {
+        min-height: 350px;
+    }
+
+    .meeting-single-item .thumb {
+        height: 350px;
+    }
+
+    .meeting-single-item .down-content {
+        padding: 35px;
+    }
+
+    .info-row {
+        gap: 20px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .meeting-single-item .thumb {
+        height: 280px;
+    }
+
+    .meeting-single-item .down-content {
+        padding: 30px 25px;
+    }
+
+    .info-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .heading-page {
+        min-height: 280px;
+        padding: 100px 15px 40px;
+    }
+
+    .heading-page h2 {
+        font-size: 26px;
+    }
+
+    .meetings-page {
+        padding: 60px 15px;
+    }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 575.98px) {
+
+    .header-area .logo {
+        font-size: 22px;
+    }
+
+    .heading-page h6 {
+        font-size: 11px;
+    }
+
+    .heading-page h2 {
+        font-size: 22px;
+    }
+
+    .meeting-single-item .thumb {
+        height: 230px;
+    }
+
+    .meeting-single-item .thumb .price {
+        top: 15px;
+        left: 15px;
+    }
+
+    .meeting-single-item .thumb .date {
+        top: 15px;
+        right: 15px;
+        width: 58px;
+        height: 66px;
+    }
+
+    .meeting-single-item .down-content {
+        padding: 25px 18px;
+    }
+
+    .meeting-single-item .down-content h4 {
+        font-size: 19px;
+    }
+
+    .divider {
+        margin: 25px 0;
+    }
+
+    .main-button-red a {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .footer {
+        padding: 35px 15px;
+    }
+
+    .footer p {
+        font-size: 11px;
+    }
+}
+
+/* =================================
+   VERY SMALL SCREENS
+================================= */
+
+@media (max-width: 350px) {
+
+    .heading-page h2 {
+        font-size: 19px;
+    }
+
+    .meeting-single-item .thumb {
+        height: 190px;
+    }
+
+    .meeting-single-item .down-content {
+        padding: 20px 14px;
+    }
+
+    .meeting-single-item .down-content h4 {
+        font-size: 17px;
+    }
+
+    .meeting-single-item .down-content .description,
+    .info-col p {
+        font-size: 12px;
+        line-height: 22px;
+    }
+
+    .share ul li,
+    .share ul li a {
+        font-size: 12px;
+    }
+
+    .main-button-red a {
+        font-size: 11px;
+        padding: 12px 10px;
+    }
+}
+
+/* =================================
+   EXTRA SMALL SCREENS
+================================= */
+
+@media (max-width: 240px) {
+
+    .header-area .logo {
+        font-size: 17px;
+    }
+
+    .heading-page h2 {
+        font-size: 16px;
+    }
+
+    .meeting-single-item .thumb {
+        height: 150px;
+    }
+
+    .meeting-single-item .down-content {
+        padding: 15px 10px;
+    }
+
+    .meeting-single-item .thumb .price span {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+    .meeting-single-item .thumb .date {
+        width: 45px;
+        height: 52px;
+    }
+
+    .meeting-single-item .thumb .date h6 {
+        font-size: 10px;
+    }
+
+    .meeting-single-item .thumb .date h6 span {
+        font-size: 16px;
+    }
+
+    .main-button-red a {
+        font-size: 10px;
+        padding: 10px 5px;
+    }
+}

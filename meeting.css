@@ -1,0 +1,565 @@
+
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =================================
+   UPCOMING MEETINGS HEADING
+================================= */
+
+.heading-page {
+    position: relative;
+    background-image: url('heading-bg.jpg');
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: clamp(120px, 15vw, 160px) 20px clamp(70px, 10vw, 110px);
+    text-align: center;
+}
+
+.heading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.header-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1140px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.header-content h6 {
+    font-size: clamp(11px, 1.5vw, 15px);
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    overflow-wrap: break-word;
+}
+
+.header-content h2 {
+    font-size: clamp(23px, 4vw, 36px);
+    font-weight: 800;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+
+/* =================================
+   COMMON BACKGROUND
+================================= */
+
+.meetings-page,
+.upcoming-meetings,
+.pagination-section,
+.footer {
+    background-color: #1f272b;
+    background-image: url('meetings-page-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+/* =================================
+   FILTER BUTTONS SECTION
+================================= */
+
+.meetings-page {
+    padding: clamp(45px, 8vw, 100px) 20px;
+}
+
+.filters {
+    text-align: center;
+    width: 100%;
+}
+
+.filters ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+
+.filters ul li {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #a12c2f;
+    background-color: #ffffff;
+    padding: 11px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    max-width: 100%;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.filters ul li.active,
+.filters ul li:hover {
+    background-color: #a12c2f;
+    color: #ffffff;
+}
+
+
+/* =================================
+   UPCOMING MEETING CARDS SECTION
+================================= */
+
+.upcoming-meetings {
+    padding: 40px 0 80px;
+}
+
+.upcoming-meetings .row > div {
+    min-width: 0;
+}
+
+.meeting-item {
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.meeting-item .thumb {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.meeting-item .thumb img {
+    width: 100%;
+    height: clamp(160px, 22vw, 220px);
+    object-fit: cover;
+    display: block;
+}
+
+.meeting-item .thumb .price {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    max-width: calc(100% - 36px);
+}
+
+.meeting-item .thumb .price span {
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #1f272b;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.meeting-item .down-content {
+    padding: clamp(18px, 3vw, 28px);
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(12px, 2vw, 22px);
+    flex: 1;
+    min-width: 0;
+}
+
+.meeting-item .down-content .date {
+    text-align: center;
+    min-width: 40px;
+    flex-shrink: 0;
+}
+
+.meeting-item .down-content .date h6 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #a12c2f;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.meeting-item .down-content .date span {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f272b;
+    margin-top: 2px;
+}
+
+.meeting-item .down-content .info {
+    flex: 1;
+    min-width: 0;
+}
+
+.meeting-item .down-content .info a {
+    text-decoration: none;
+}
+
+.meeting-item .down-content .info h4 {
+    font-size: clamp(15px, 1.8vw, 18px);
+    font-weight: 700;
+    color: #1f272b;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+    overflow-wrap: break-word;
+}
+
+.meeting-item .down-content .info h4:hover {
+    color: #a12c2f;
+}
+
+.meeting-item .down-content .info p {
+    font-size: clamp(12px, 1.4vw, 13.5px);
+    color: #4a4a4a;
+    line-height: 1.7;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+
+/* =================================
+   PAGINATION SECTION
+================================= */
+
+.pagination-section {
+    padding: 20px 0 80px;
+}
+
+.pagination {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.pagination ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+
+.pagination ul li a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    background-color: #ffffff;
+    color: #1f272b;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.pagination ul li.active a,
+.pagination ul li a:hover {
+    background-color: #a12c2f;
+    color: #ffffff;
+}
+
+
+/* =================================
+   FOOTER SECTION
+================================= */
+
+.footer {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: clamp(30px, 5vw, 50px) 0;
+}
+
+.footer p {
+    text-transform: uppercase;
+    font-size: clamp(11px, 1.5vw, 13px);
+    color: #ffffff;
+    line-height: 1.85;
+    margin-bottom: 0;
+    letter-spacing: 0.3px;
+    overflow-wrap: break-word;
+}
+
+.footer p a {
+    color: #f5a425;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer p a:hover {
+    color: #dc911c;
+}
+
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 991.98px) {
+
+    .meetings-page {
+        padding: 60px 15px;
+    }
+
+    .upcoming-meetings {
+        padding: 35px 0 65px;
+    }
+
+    .meeting-item .thumb img {
+        height: 200px;
+    }
+
+    .meeting-item .down-content {
+        gap: 15px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 575.98px) {
+
+    .heading-page {
+        padding: 120px 15px 75px;
+    }
+
+    .heading-content {
+        width: 100%;
+    }
+
+    .header-content h6 {
+        font-size: 11px;
+    }
+
+    .header-content h2 {
+        font-size: 25px;
+    }
+
+    .meetings-page {
+        padding: 45px 12px;
+    }
+
+    .filters ul {
+        gap: 8px;
+    }
+
+    .filters ul li {
+        padding: 10px 18px;
+        font-size: 11px;
+    }
+
+    .meeting-item .thumb img {
+        height: 210px;
+    }
+
+    .meeting-item .down-content {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .pagination-section {
+        padding: 20px 0 60px;
+    }
+
+}
+
+
+/* =================================
+   EXTRA SMALL SCREENS
+================================= */
+
+@media (max-width: 350px) {
+
+    .heading-page {
+        padding: 110px 10px 65px;
+    }
+
+    .header-content h6 {
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+
+    .header-content h2 {
+        font-size: 21px;
+        letter-spacing: 0.5px;
+    }
+
+    .meetings-page {
+        padding: 35px 10px;
+    }
+
+    .filters ul {
+        gap: 6px;
+    }
+
+    .filters ul li {
+        padding: 8px 12px;
+        font-size: 10px;
+        flex: 0 1 auto;
+        max-width: 100%;
+    }
+
+    .meeting-item {
+        border-radius: 15px;
+    }
+
+    .meeting-item .thumb img {
+        height: 170px;
+    }
+
+    .meeting-item .thumb .price {
+        top: 10px;
+        left: 10px;
+    }
+
+    .meeting-item .thumb .price span {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .meeting-item .down-content {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .meeting-item .down-content .date {
+        min-width: 32px;
+    }
+
+    .meeting-item .down-content .date h6 {
+        font-size: 11px;
+    }
+
+    .meeting-item .down-content .date span {
+        font-size: 19px;
+    }
+
+    .meeting-item .down-content .info h4 {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .meeting-item .down-content .info p {
+        font-size: 11px;
+    }
+
+    .footer p {
+        font-size: 10px;
+    }
+
+}
+
+
+/* =================================
+   VERY SMALL SCREENS
+================================= */
+
+@media (max-width: 240px) {
+
+    .heading-page {
+        padding: 100px 8px 55px;
+    }
+
+    .header-content h6 {
+        font-size: 9px;
+    }
+
+    .header-content h2 {
+        font-size: 18px;
+    }
+
+    .meetings-page {
+        padding: 30px 8px;
+    }
+
+    .filters ul {
+        gap: 5px;
+    }
+
+    .filters ul li {
+        width: auto;
+        padding: 7px 9px;
+        font-size: 9px;
+    }
+
+    .meeting-item .thumb img {
+        height: 140px;
+    }
+
+    .meeting-item .down-content {
+        padding: 12px 9px;
+        gap: 8px;
+    }
+
+    .meeting-item .down-content .date {
+        min-width: 27px;
+    }
+
+    .meeting-item .down-content .date h6 {
+        font-size: 9px;
+    }
+
+    .meeting-item .down-content .date span {
+        font-size: 16px;
+    }
+
+    .meeting-item .down-content .info h4 {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .meeting-item .down-content .info p {
+        font-size: 10px;
+    }
+
+    .footer p {
+        font-size: 9px;
+    }
+
+}

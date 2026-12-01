@@ -1,0 +1,461 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #1f272b;
+    background-image: url("meetings-bg.jpg");
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* =================================
+   HEADER NAVIGATION
+================================= */
+
+.header-area {
+    background-color: #212529;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.header-area .navbar {
+    padding: 0;
+}
+
+.header-area .navbar-nav .nav-item {
+    margin-left: 22px;
+}
+
+.header-area .navbar-nav .nav-link {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    transition: color 0.3s ease;
+}
+
+.header-area .navbar-nav .nav-link.active,
+.header-area .navbar-nav .nav-link:hover {
+    color: #f5a425;
+}
+
+/* Mobile Navbar Toggler */
+
+.header-area .navbar-toggler {
+    border-color: #ffffff;
+}
+
+.header-area .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.header-area .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Section Scroll Spacing */
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* =================================
+   HEADING PAGE
+================================= */
+
+.heading-page {
+    position: relative;
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px 20px;
+    overflow: hidden;
+}
+
+.heading-page::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("contatc.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: grayscale(35%);
+    z-index: 1;
+}
+
+.heading-page .container {
+    position: relative;
+    z-index: 2;
+}
+
+.heading-page h6 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.heading-page h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+/* =================================
+   CONTACT US HEADER
+================================= */
+
+.contact-us-header {
+    width: 100%;
+    padding: 110px 20px 80px;
+    text-align: center;
+    background-position: center center;
+    background-repeat: repeat;
+}
+
+.contact-us-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+/* =================================
+   CONTACT US SECTION
+================================= */
+
+.contact-us {
+    padding: 90px 0;
+    background: transparent;
+}
+
+/* Left White Form Box */
+
+.contact-form {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 45px 40px;
+    width: 100%;
+    min-width: 0;
+}
+
+.contact-form h2 {
+    text-transform: uppercase;
+    color: #1f272b;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 22px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.contact-form fieldset {
+    min-width: 0;
+    border: 0;
+}
+
+.contact-form input {
+    width: 100%;
+    height: 44px;
+    border-radius: 22px;
+    background-color: #f7f7f7;
+    border: none;
+    outline: none;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #7a7a7a;
+    padding: 0 22px;
+    margin-bottom: 28px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #7a7a7a;
+}
+
+.contact-form textarea {
+    width: 100%;
+    min-height: 150px;
+    max-height: 180px;
+    border-radius: 20px;
+    background-color: #f7f7f7;
+    border: none;
+    outline: none;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #7a7a7a;
+    padding: 18px 22px;
+    margin-bottom: 28px;
+    resize: vertical;
+}
+
+.contact-form button.button {
+    background-color: #a12c2f;
+    color: #ffffff;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 13px 30px;
+    border-radius: 25px;
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    max-width: 100%;
+}
+
+.contact-form button.button:hover {
+    background-color: #872326;
+}
+
+/* =================================
+   RIGHT RED INFO CARD
+================================= */
+
+.right-info {
+    background-color: #a12c2f;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 100%;
+}
+
+.right-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.right-info ul li {
+    border-bottom: 1px solid rgba(250, 250, 250, 0.15);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.right-info ul li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.right-info h6 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.right-info span {
+    display: block;
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 991.98px) {
+
+    .header-area .navbar-nav .nav-item {
+        margin-left: 0;
+    }
+
+    .header-area .navbar-collapse {
+        background-color: #212529;
+        padding: 15px 0;
+    }
+
+    .contact-us {
+        padding: 60px 0;
+    }
+
+    .contact-form {
+        padding: 35px 30px;
+    }
+
+    .right-info {
+        padding: 35px 30px;
+    }
+
+    .contact-us-header {
+        padding: 80px 20px 50px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 767.98px) {
+
+    .heading-page {
+        min-height: 300px;
+        padding: 100px 15px 30px;
+    }
+
+    .heading-page h2 {
+        font-size: 25px;
+    }
+
+    .contact-us-header {
+        padding: 60px 15px 30px;
+    }
+
+    .contact-us-header h2 {
+        font-size: 23px;
+    }
+
+    .contact-us {
+        padding: 40px 0;
+    }
+
+    .contact-form {
+        padding: 30px 25px;
+    }
+
+    .contact-form h2 {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .right-info {
+        padding: 30px;
+    }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+    .heading-page h6 {
+        font-size: 11px;
+    }
+
+    .heading-page h2 {
+        font-size: 21px;
+    }
+
+    .contact-us-header h2 {
+        font-size: 20px;
+    }
+
+    .contact-form {
+        padding: 25px 18px;
+        border-radius: 15px;
+    }
+
+    .contact-form h2 {
+        font-size: 18px;
+    }
+
+    .contact-form input {
+        font-size: 11px;
+        padding: 0 16px;
+    }
+
+    .contact-form textarea {
+        font-size: 11px;
+        padding: 15px 16px;
+    }
+
+    .contact-form button.button {
+        font-size: 11px;
+        padding: 12px 20px;
+    }
+
+    .right-info {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .right-info h6 {
+        font-size: 14px;
+    }
+
+    .right-info span {
+        font-size: 12px;
+    }
+}
+
+/* =================================
+   VERY SMALL SCREENS
+================================= */
+
+@media (max-width: 240px) {
+
+    .heading-page h2 {
+        font-size: 17px;
+    }
+
+    .contact-us-header h2 {
+        font-size: 17px;
+    }
+
+    .contact-form {
+        padding: 18px 12px;
+    }
+
+    .contact-form h2 {
+        font-size: 15px;
+    }
+
+    .contact-form input {
+        font-size: 10px;
+        padding: 0 12px;
+    }
+
+    .contact-form textarea {
+        font-size: 10px;
+        padding: 12px;
+    }
+
+    .contact-form button.button {
+        font-size: 9px;
+        padding: 10px 12px;
+    }
+
+    .right-info {
+        padding: 20px 15px;
+    }
+
+    .right-info h6 {
+        font-size: 12px;
+    }
+
+    .right-info span {
+        font-size: 10px;
+    }
+}
